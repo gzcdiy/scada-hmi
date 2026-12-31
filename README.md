@@ -129,13 +129,12 @@ docker compose up -d
 
 第三方组件许可证见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
-## 联系
+## 联系与公司信息
 
-张家口陆祺智控工程技术有限责任公司
-
-技术交流 / 问题反馈，扫码加入 QQ 群：
-
-<img src="docs/assets/qq-group.png" width="220" alt="QQ 群二维码">
+- 公司：张家口陆祺智控工程技术有限责任公司（LuQi Smart Control）
+- 地址：河北省张家口市涿鹿县
+- 电话：0313-6731626
+- QQ：21177958
 
 ---
 
@@ -237,8 +236,7 @@ Third-party component licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PART
 
 ## Contact
 
-Zhangjiakou Luche Intelligent Control Engineering Technology Co., Ltd.
-
-Technical discussion / issue reporting — scan to join our QQ group:
-
-<img src="docs/assets/qq-group.png" width="220" alt="QQ group QR code">
+- Company: Zhangjiakou LuQi Smart Control Engineering Technology Co., Ltd. (LuQi Smart Control)
+- Address: Zhuolu County, Zhangjiakou, Hebei, China
+- Tel: +86-313-6731626
+- QQ: 21177958
