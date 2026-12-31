@@ -129,6 +129,12 @@ docker compose up -d
 
 第三方组件许可证见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
+## 捐助支持
+
+如果您觉得本项目对您有帮助，欢迎通过支付宝（Alipay 全球收款码）随意捐助，用于本项目的持续维护。国内外朋友都可以扫码，境外朋友用支持收款码的汇款机构 App 扫码即可自动填充收款人信息。
+
+<img src="docs/assets/alipay-donate.png" width="220" alt="Alipay donate QR code">
+
 ## 联系与公司信息
 
 - 公司：张家口陆祺智控工程技术有限责任公司（LuQi Smart Control）
@@ -233,6 +239,12 @@ delivering this platform to customers without open-sourcing your changes),
 please contact us for a commercial license.
 
 Third-party component licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Donate
+
+If this project helps you, donations via Alipay (global collection QR code) are warmly welcome. International supporters can scan it with a supported remittance app (Hanpass, WireBarley, GmoneyTrans, etc.) to auto-fill the recipient information.
+
+<img src="docs/assets/alipay-donate.png" width="220" alt="Alipay donate QR code">
 
 ## Contact
 
